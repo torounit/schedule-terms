@@ -16,7 +16,8 @@
 .wp-env.test.json
 composer.json
 composer.lock
-package-lock.json
+pnpm-lock.yaml
+pnpm-workspace.yaml
 package.json
 phpcs.xml.dist
 phpunit.xml.dist
