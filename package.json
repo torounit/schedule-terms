@@ -6,7 +6,7 @@
 	"license": "GPL-2.0+",
 	"scripts": {
 		"wp-env": "wp-env",
-		"test:php": "npm run test:php:setup && npm run test:php:base",
+		"test:php": "pnpm run test:php:setup && pnpm run test:php:base",
 		"test:php:setup": "wp-env --config=.wp-env.test.json start",
 		"test:php:base": "wp-env --config=.wp-env.test.json run --env-cwd='wp-content/plugins/schedule-terms' wordpress vendor/bin/phpunit -c phpunit.xml.dist",
 		"packages-update": "wp-scripts packages-update",
@@ -24,6 +24,7 @@
 		"type": "git",
 		"url": "https://github.com/torounit/schedule-terms.git"
 	},
+	"packageManager": "pnpm@12.29.0",
 	"devDependencies": {
 		"@types/react": "^18.3.31",
 		"@types/react-dom": "^18.3.7",
@@ -35,11 +36,11 @@
 	},
 	"lint-staged": {
 		"*.js": [
-			"npm run format-js",
-			"npm run lint-js"
+			"pnpm run format-js",
+			"pnpm run lint-js"
 		],
 		"*.php": [
-			"npm run lint-php"
+			"pnpm run lint-php"
 		]
 	},
 	"dependencies": {
