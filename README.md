@@ -4,7 +4,7 @@ Contributors:      Toro_Unit,hamworks
 Donate link:       https://www.paypal.me/torounit  
 Tags:              schedule, term  
 Requires at least: 6.8  
-Tested up to:      7.1  
+Tested up to:      7.2  
 Requires PHP:      8.2  
 Stable tag:        2.1.0  
 License:           GPLv2 or later  
@@ -53,6 +53,10 @@ Yes, scheduling can be enabled for any taxonomy that is shown in the admin UI (`
 3. Set datetime in "Schedule Terms" panel.
 
 ## Changelog
+
+### Unreleased
+
+* Tested up to WordPress 7.2.
 
 ### 2.1.0
 
